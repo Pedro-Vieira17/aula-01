@@ -1,12 +1,14 @@
 body{
     background-color: rgb(197, 197, 197);
     color: rgb(0, 0, 0);
+
 }
 
 img {
    width: 600px;
    height: auto;
    border-radius: 50px;
+  
 }
 
 header{
@@ -30,6 +32,31 @@ h1{
     font-family: Georgia, 'Times New Roman', Times, serif;
 }
 
-footer{
+.musicasmarcantes{
+   font-size: 28px; 
+ font-family: serif;
+}
 
+.fimdesemananorio{
+    font-size: 18px;
+}
+
+.OQQELESVAOFALAR{
+    font-size: 18px;
+}
+
+.espelho{
+    font-size: 18px;
+}
+
+.descrição{
+    font-size: 18px;
+}
+
+.frasemarcante{
+    font-size: 25px;
+}
+
+.frase {
+    font-size: 18px;
 }
