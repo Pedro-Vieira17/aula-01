@@ -1,7 +1,35 @@
 body{
+    background-color: rgb(197, 197, 197);
+    color: rgb(0, 0, 0);
+}
+
+img {
+   width: 600px;
+   height: auto;
+   border-radius: 50px;
+}
+
+header{
+   font-size: 30px; 
+}
+button{
+    color: rgb(255, 255, 255);
     background-color: black;
 }
 
-img{
-    
+
+h2{
+    color: rgb(104, 0, 0);
+}
+
+pre{
+ color: rgb(66, 66, 66);
+}
+
+h1{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+footer{
+
 }
